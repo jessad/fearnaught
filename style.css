@@ -1,7 +1,7 @@
 * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 :root {
@@ -34,20 +34,7 @@ h2 a {
   color: #f89130;
 }
 
-
-/* Layout Utilities */
-.container {
-    width: 90%;
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 0 20px;
-}
-
-main {
-    flex: 1;
-    padding: 40px 0;
-}
-/*Navigation  */
+/* Navbar */
 .navbar {
   background: #fff;
   padding: 10px;
@@ -87,41 +74,208 @@ main {
   margin-left: 10px;
 }
 
-/* Page Components */
+/* Hero */
+
 .hero {
-    background: linear-gradient(135deg, #0066cc, #004499);
-    color: #ffffff;
-    padding: 60px 40px;
-    border-radius: 8px;
-    margin-bottom: 30px;
+  margin-bottom: 50px;
+  height: 600px;
 }
 
-.hero h1 {
-    font-size: 2.5rem;
-    margin-bottom: 10px;
+.hero .container {
+  background-size: contain;
+  background-position: center bottom;
+  height: 300px;
 }
 
-.content {
-    background-color: #ffffff;
-    padding: 40px;
-    border-radius: 8px;
-    border: 1px solid #e0e0e0;
+.hero .hero-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+  max-width: 600px;
+  width: 100%;
+  margin: 0 auto;
 }
 
-.content h2 {
-    margin-bottom: 15px;
+.hero .banner {
+  text-align: center;
+  padding: 40px;
 }
 
-.content p {
-    margin-bottom: 15px;
+.hero .banner img {
+  max-width: 80%;
+  display: inline-block;
 }
 
-/* Footer */
-footer {
-    background-color: #1a1a1a;
-    color: #ffffff;
-    text-align: center;
-    padding: 20px 0;
-    font-size: 0.9rem;
-    margin-top: auto;
+/* .hero .hero-content {
+  width: 70%;
+} */
+
+.hero .hero-text {
+  margin-bottom: 20px;
+}
+
+/* Video */
+.video {
+  padding: 10px 0 40px;
+}
+
+.video-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.video-preview {
+  margin-bottom: 20px;
+}
+
+/* Testimonials */
+.testimonials {
+  padding: 40px 0;
+}
+
+.testimonials .testimonials-heading {
+  width: 700px;
+  margin-bottom: 40px;
+}
+
+/* Utlity Classes */
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.container-sm {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* Buttons */
+
+.btn {
+  display: inline-block;
+  padding: 13px 20px;
+  background: var(--primary-colour);
+  color: #333;
+  font-weight: 600;
+  text-decoration: none;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.5;
+  white-space: nowrap;
+}
+
+.btn i {
+  margin-right: 10px;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+.btn-light {
+  background: var(--light-colour);
+  color: #fff;
+}
+
+.btn-dark {
+  background: var(--dark-colour);
+  color: #fff;
+}
+
+.btn-block {
+  display: block;
+  width: 100%;
+}
+
+/* Text Classes */
+.text-xxl {
+  font-size: 3rem;
+  line-height: 1.2;
+  font-weight: 600;
+  margin: 20px 0 20px;
+}
+
+.text-xl {
+  font-size: 2.2rem;
+  line-height: 1.4;
+  font-weight: normal;
+  margin: 40px 0 20px;
+}
+
+.text-lg {
+  font-size: 1.8rem;
+  line-height: 1.4;
+  font-weight: normal;
+  margin: 30px 0 20px;
+}
+
+.text-md {
+  font-size: 1.2rem;
+  line-height: 1.4;
+  font-weight: normal;
+  margin: 20px 0 10px;
+}
+
+.text-sm {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  font-weight: normal;
+  margin: 10px 0 5px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* Background */
+.bg-primary {
+  background: var(--primary-colour);
+  color: #fff;
+}
+
+.bg-light {
+  background: var(--light-colour);
+  color: #333;
+}
+
+.bg-primary {
+  background: var(--dark-colour);
+  color: #fff;
+}
+
+.bg-black {
+  background: #000;
+  color: #fff;
+}
+
+/* Extras */
+
+.bottom-banner {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background-color: #df720c;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 15px 10px;
+  font-size: 16px;
+  z-index: 1000;
+  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.bottom-banner button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 18px;
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  cursor: pointer;
 }
